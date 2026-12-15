@@ -207,7 +207,7 @@
       }
     ]
   },
-  "model": "sonnet",
+  "model": "opus",
   "outputStyle": "simple-english:simple-english",
   "permissions": {
     "defaultMode": "auto"
